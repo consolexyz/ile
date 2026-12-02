@@ -34,6 +34,12 @@ describe("running Ilé from a fork", () => {
     await expect(load({ AGENT_ADDRESS: "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266", ATTRIBUTION_CODE: "", GITHUB_REPOSITORY: "" })).rejects.toThrow(/set ATTRIBUTION_CODE/);
   });
 
+  it("treats the documented optional placeholder as unset", async () => {
+    const c = await load({ AGENT_ADDRESS: "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266", ATTRIBUTION_CODE: "Optional", GITHUB_REPOSITORY: "someone/ile" });
+    expect(c.ATTRIBUTION_CODE).toMatch(/^celo_[0-9a-f]{12}$/);
+    expect(c.ATTRIBUTION_CODE).not.toBe("celo_10e86a43fdc3");
+  });
+
   it("refuses a mistyped wallet or tag instead of running with it", async () => {
     await expect(load({ AGENT_ADDRESS: "0x123" })).rejects.toThrow(/invalid/);
     vi.unstubAllEnvs();

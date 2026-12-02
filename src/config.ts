@@ -23,7 +23,8 @@ export const AGENT_ADDRESS: Address = getAddress(fromEnv("AGENT_ADDRESS") ?? ILE
  * wallet gets a code made from its own repository name (or sets ATTRIBUTION_CODE), so its activity is never
  * counted as Ilé's.
  */
-export const ATTRIBUTION_CODE = fromEnv("ATTRIBUTION_CODE") ?? forkCode() ?? "celo_10e86a43fdc3";
+const configuredAttributionCode = fromEnv("ATTRIBUTION_CODE");
+export const ATTRIBUTION_CODE = (configuredAttributionCode?.toLowerCase() === "optional" ? undefined : configuredAttributionCode) ?? forkCode() ?? "celo_10e86a43fdc3";
 function forkCode(): string | undefined {
   if (AGENT_ADDRESS === ILE_AGENT) return undefined; // Ilé itself, even if the variable names its own wallet
   const repo = fromEnv("GITHUB_REPOSITORY");

@@ -38,7 +38,7 @@ In your fork on GitHub, open **Settings**, then **Secrets and variables**, then 
    |---|---|---|
    | `AGENT_ADDRESS` | The address from step 2 | The agent refuses to run if the key belongs to any other wallet. |
    | `GAS_IN_USDT` | `true` | Pays gas in USD₮, so the wallet needs no CELO. |
-   | `ATTRIBUTION_CODE` | Optional | Your own ERC-8021 code, if you have one. Without it, the agent makes one from your repository's name, so your payments are never counted as Ilé's. |
+   | `ATTRIBUTION_CODE` | Leave blank or omit | Your own ERC-8021 code, if you have one. Without it, the agent makes one from your repository's name, so your payments are never counted as Ilé's. |
 
 ## 4. Describe your household
 

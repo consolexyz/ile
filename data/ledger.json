@@ -4,28 +4,28 @@
   "payments": [],
   "decisions": [
     {
-      "at": "2026-12-03T18:18:10.888Z",
+      "at": "2026-12-04T10:20:01.041Z",
       "billId": "halimah-electricity",
       "period": "once",
       "action": "failed",
       "reason": "Textile 400 invalid_request: Your wallet does not hold enough of the sell token to settle this trade"
     },
     {
-      "at": "2026-12-03T18:18:11.391Z",
+      "at": "2026-12-04T10:20:01.723Z",
       "billId": "gbolahan-data",
       "period": "once",
       "action": "failed",
       "reason": "Textile 400 invalid_request: Your wallet does not hold enough of the sell token to settle this trade"
     },
     {
-      "at": "2026-12-03T18:18:11.957Z",
+      "at": "2026-12-04T10:20:02.699Z",
       "billId": "eniola-transport",
       "period": "once",
       "action": "failed",
       "reason": "Textile 400 invalid_request: Your wallet does not hold enough of the sell token to settle this trade"
     },
     {
-      "at": "2026-12-03T18:18:12.559Z",
+      "at": "2026-12-04T10:20:03.410Z",
       "billId": "halimah-upkeep",
       "period": "once",
       "action": "failed",
